@@ -12,6 +12,7 @@ export default function Sidebar() {
 
                 {NAV_ITEMS.map((item) => (
                     <NavLink
+                        key={item.to}
                         to={item.to}
                         className={({ isActive }) =>
                             isActive ? 'font-semibold underline pl-2' : 'font-medium hover:underline pl-2'

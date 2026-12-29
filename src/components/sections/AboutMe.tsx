@@ -25,7 +25,7 @@ export default function AboutMe() {
                 </a>
                 . Over the last years I've been working with a variety of
                 technologies, such as Go, React, Postgres, Redis, Docker and
-                AWS. On this website, I host some small applications I've built to help me in my day-to-day life.
+                AWS. On this website, I host my personal blog and some small applications I've built to help me in my day-to-day life.
                 The source code for all of them, including this website is available on my{" "}
                 <a
                     href="https://github.com/fernandesenzo"

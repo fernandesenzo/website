@@ -10,6 +10,7 @@ export default function Header() {
             <nav className="flex gap-6">
                 {NAV_ITEMS.map((item) => (
                     <NavLink
+                        key={item.to}
                         to={item.to}
                         className={({ isActive }) =>
                             isActive ? 'font-semibold underline' : 'font-medium hover:underline'
